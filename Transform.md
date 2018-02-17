@@ -23,7 +23,24 @@ The parent transform of the GameObject
 
 The array of child transforms of the GameObject
 
-`Transform toWorldSpace`
- Read only 
+`(Transform) toWorldSpace (read only)` 
 
-Return a transform with the world space position, rotaion and scale of the GameObject
+Return a transform with the world position, rotation and scale of the GameObject
+
+## Methods
+
+`Translate(p5.Vector v)`
+
+`Translate(float x, float y)`
+
+Translate the GameObject
+
+`Rotate(float angle)`
+
+Rotate the GameObject with angle in degree
+
+`Scale(p5.Vector v)`
+
+`Scale(float x, float y)`
+
+Scale the GameObject
