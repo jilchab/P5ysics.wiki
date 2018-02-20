@@ -3,8 +3,8 @@
 Accessor for position, rotation, scale and parent transform.
 
 ### Navigate this page:
-1. [Properties](##properties)
-1. [Methods](##methods)
+1. [Properties](#properties)
+1. [Methods](#methods)
 
 ## Properties
 `(p5.Vector) position`
